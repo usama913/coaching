@@ -1,0 +1,7 @@
+D:\Projects\Helpy-git\Coaching\obj\Release\net6.0\PubTmp\Out\Coaching.exe
+D:\Projects\Helpy-git\Coaching\obj\Release\net6.0\PubTmp\Out\appsettings.Development.json
+D:\Projects\Helpy-git\Coaching\obj\Release\net6.0\PubTmp\Out\appsettings.json
+D:\Projects\Helpy-git\Coaching\obj\Release\net6.0\PubTmp\Out\Coaching.dll
+D:\Projects\Helpy-git\Coaching\obj\Release\net6.0\PubTmp\Out\Coaching.deps.json
+D:\Projects\Helpy-git\Coaching\obj\Release\net6.0\PubTmp\Out\Coaching.runtimeconfig.json
+D:\Projects\Helpy-git\Coaching\obj\Release\net6.0\PubTmp\Out\Coaching.pdb
